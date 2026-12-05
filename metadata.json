@@ -1,0 +1,6 @@
+{
+  "name": "The Greek Plumber — Dimitrios Gkasialis",
+  "description": "Official personal brand of Dimitrios Gkasialis (@thegreekplumber), a second-generation plumber from Athens living and plumbing in Hawaii. Fixing Pipes & Spreading Aloha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
